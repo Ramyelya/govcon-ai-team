@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+tests/test-results.json
+review/decision-card-*.txt
+review/gate-result-*.txt

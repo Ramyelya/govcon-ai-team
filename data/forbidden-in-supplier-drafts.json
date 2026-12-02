@@ -1,0 +1,18 @@
+{
+  "note": "Strings that identify the end buyer. None may appear in anything said or sent to a supplier (Mode 3 rule). ZIP codes and the city name alone are allowed. The Example City entries match the SYNTHETIC worked example; add each real buyer's agency name, department, street address and email domain here before drafting for a live deal.",
+  "literals": [
+    "Example City Purchasing",
+    "Example City Warehouse",
+    "100 Example Street",
+    "one hundred Example Street",
+    "example-city.gov",
+    "City of Houston",
+    "houstontx"
+  ],
+  "regexes": [
+    "EXAMPLE-[A-Z]{2,4}-\\d{3}",
+    "\\b(?:INF|ITB|IFB|RFP|RFQ)-\\d{4}-\\d{3,4}\\b",
+    "[A-Z0-9._%+-]+@[A-Z0-9.-]+\\.gov\\b",
+    "\\b(?:solicitation|bid|rfq|rfp|ifb)\\s*(?:no\\.?|number|#)\\s*[:\\-]?\\s*[A-Z0-9][A-Z0-9-]{4,}"
+  ]
+}

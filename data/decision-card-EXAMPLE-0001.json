@@ -1,0 +1,82 @@
+{
+  "_note": "SYNTHETIC EXAMPLE - not a real deal",
+  "deal": "EXAMPLE-INF-001",
+  "sell_to": {
+    "v": "Example City Purchasing (بيع مباشر، احنا المتعاقد)",
+    "src": "صفحة المناقصة"
+  },
+  "product": {
+    "v": "الصنف المثال EX-100 + بند شحن منفصل",
+    "src": "صفحة المناقصة"
+  },
+  "quantity": {
+    "v": "30 وحدة",
+    "src": "صفحة المناقصة"
+  },
+  "spec": {
+    "v": "موديل EX-100، جديد. الدرجة (grade) مش مكتوبة",
+    "src": "صفحة المناقصة"
+  },
+  "primary_supplier": {
+    "v": "UNKNOWN",
+    "who": "وكيل الموردين بعد ما العروض المكتوبة توصل",
+    "by": "الخميس 14 يناير 9 الصبح"
+  },
+  "alternate_supplier": {
+    "v": "UNKNOWN",
+    "who": "وكيل الموردين بعد ما العروض المكتوبة توصل",
+    "by": "الخميس 14 يناير 9 الصبح"
+  },
+  "confirmed_in_writing": {
+    "v": "ولا حاجة لسه",
+    "src": "ملف الصفقة"
+  },
+  "needs_confirmation": {
+    "v": "السعر، المخزون، حجز الكمية، سعر التوصيل، الدرجة",
+    "src": "ملف الصفقة"
+  },
+  "margin_primary": {
+    "v": "UNKNOWN",
+    "who": "وكيل التسعير من العرض المكتوب",
+    "by": "الخميس 14 يناير 9 الصبح"
+  },
+  "margin_alternate": {
+    "v": "UNKNOWN",
+    "who": "وكيل التسعير من العرض المكتوب",
+    "by": "الخميس 14 يناير 9 الصبح"
+  },
+  "cash_before_collection": {
+    "v": "حوالي 15,500 دولار (تقدير على سعر منشور، مش عرض مورد - مثال)",
+    "src": "ملف الصفقة"
+  },
+  "kill_date": {
+    "v": "الخميس 14 يناير 9 الصبح؛ التقديم الجمعة 15 يناير 12 الظهر",
+    "src": "صفحة المناقصة"
+  },
+  "open_mandatory": {
+    "v": "قراءة الشروط، الدرجة، عرض مورد مكتوب",
+    "src": "ملف الصفقة"
+  },
+  "recommendation": {
+    "v": "WAIT_FOR_ITEM",
+    "src": "لجنة المراجعة G1 (مثال)"
+  },
+  "action": {
+    "v": "وافق على 3 إيميلات طلب سعر بعد مراجعة المقعد 8",
+    "src": "ملف الصفقة"
+  },
+  "person": {
+    "v": "Supplier A، Supplier B، Supplier C",
+    "src": "data/suppliers-EXAMPLE-0001.json"
+  },
+  "script": {
+    "v": "3 مسودات بعنوان Quote request: 30 units model EX-100",
+    "src": "drafts/supplier-quote-request-EXAMPLE-0001.md"
+  },
+  "snapshot": {
+    "agency_due": "2027-01-15 12:00 CST",
+    "spec": "EX-100 grade not stated",
+    "supplier_price": "PUBLISHED 500.00",
+    "stock_state": "NONE"
+  }
+}

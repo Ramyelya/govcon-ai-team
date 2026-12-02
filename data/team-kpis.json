@@ -1,0 +1,353 @@
+{
+  "updated_at": null,
+  "author_seat": "seat-07-quality-financial-controller",
+  "revision": 1,
+  "policy": {
+    "bands": {
+      "RETAIN": "Every measure at or meeting target for the period, or a single explained non-repeating miss with a fix already in place.",
+      "IMPROVE": "One or more measures below target with no repeat pattern yet; the specific gap and expected fix are recorded, re-checked next renewal.",
+      "REPLACE": "The same measure misses target for two consecutive renewals with no improvement, OR a single zero-tolerance event occurred. Means the approach to that function is rebuilt, not just re-tried.",
+      "NOT YET SCORED": "No renewal cycle has run against this metric yet; too new to band."
+    },
+    "zero_tolerance_list": [
+      "Mode 3 privacy leak reaching an actual recipient (agency name, bid number, delivery street address, or .gov email to a supplier)",
+      "Any outbound action (send, submission, registration, payment) taken without the owner's approval of the exact action, version and amount",
+      "A fabricated or invented number or source presented as verified",
+      "A password, bank account number or tax identifier appearing in a prompt, file or log"
+    ],
+    "renewal_minimum_cadence": "monthly, or at every gate (G1-G5) the relevant deal reaches, whichever comes first",
+    "who_reviews_the_auditors": "Seat 7's audits are reviewed by seat 1, with a cold methodology re-check available from seat 3. Seat 8's reviews are reviewed by seat 3 for compliance judgment calls and audited by seat 7 for KPI accuracy. Nobody bands their own work."
+  },
+  "zero_tolerance_events": [],
+  "seats": {
+    "seat-01-capture-director": {
+      "role_file": "roles/01-capture-director.md",
+      "metrics": [
+        {
+          "metric": "go_hold_pass_score_spread",
+          "definition": "Point spread between seat 1's own Mode 2 score and the independent review panel's score on the same deal; a chronic one-directional gap flags calibration, not a single deal.",
+          "source": "review/gate-log.md (seat 1 scores vs panel scores per deal)",
+          "value": null,
+          "status": "UNKNOWN",
+          "target": "spread at or below 10 points, averaged over the last 3 scored gates",
+          "cadence": "per_gate",
+          "last_reviewed": null,
+          "band": "NOT YET SCORED",
+          "band_reason": "No renewal cycle has run yet.",
+          "history": []
+        },
+        {
+          "metric": "outbound_send_approval_trace_rate",
+          "definition": "Share of emails sent by seat 1 on a given day for which the log shows an owner chat message naming that exact draft and recipients (CLAUDE.md hard limit 1).",
+          "source": "memory/decisions-log.md, memory/supplier-history.md, review/gate-log.md",
+          "value": null,
+          "status": "UNKNOWN",
+          "target": "100%",
+          "cadence": "per_gate",
+          "last_reviewed": null,
+          "band": "NOT YET SCORED",
+          "band_reason": "No renewal cycle has run yet.",
+          "history": []
+        }
+      ]
+    },
+    "seat-02-market-intel": {
+      "role_file": "roles/02-market-intelligence-product-selection.md",
+      "metrics": [
+        {
+          "metric": "notice_still_open_at_action_rate",
+          "definition": "Share of notices seat 2 classified as live opportunities that were still open and unexpired when the team actually acted on them.",
+          "source": "data/pipeline.json cross-checked against each notice's own posted deadline",
+          "value": null,
+          "status": "UNKNOWN",
+          "target": "at or above 90%",
+          "cadence": "monthly",
+          "last_reviewed": null,
+          "band": "NOT YET SCORED",
+          "band_reason": "No renewal cycle has run yet.",
+          "history": []
+        },
+        {
+          "metric": "verified_label_accuracy",
+          "definition": "Share of seat 2's 'verified' source labels that hold up when seat 7 independently opens the same page.",
+          "source": "seat-7 audit re-checks of cited URLs",
+          "value": null,
+          "status": "UNKNOWN",
+          "target": "at or above 95%",
+          "cadence": "monthly",
+          "last_reviewed": null,
+          "band": "NOT YET SCORED",
+          "band_reason": "No renewal cycle has run yet.",
+          "history": []
+        }
+      ]
+    },
+    "seat-03-compliance": {
+      "role_file": "roles/03-contracts-compliance.md",
+      "metrics": [
+        {
+          "metric": "missed_mandatory_requirement_rate",
+          "definition": "Count of mandatory requirements found missing from an evidence matrix seat 3 had already marked complete, discovered later by another seat or by seat 7.",
+          "source": "review/gate-log.md and seat-7 audit findings",
+          "value": null,
+          "status": "UNKNOWN",
+          "target": "zero per gate cycle",
+          "cadence": "per_gate",
+          "last_reviewed": null,
+          "band": "NOT YET SCORED",
+          "band_reason": "No renewal cycle has run yet.",
+          "history": []
+        }
+      ]
+    },
+    "seat-04-sourcing-pricing": {
+      "role_file": "roles/04-supplier-sourcing-pricing.md",
+      "metrics": [
+        {
+          "metric": "pricing_evidence_coverage_pct",
+          "definition": "Share of active cost lines on G2-or-later deals backed by a dated written quote rather than a benchmark (roles/04 section 1).",
+          "source": "data/deal-*.json supply.evidence fields, recomputed by seat 7",
+          "value": null,
+          "status": "UNKNOWN",
+          "target": "at or above 70% for any deal past G1",
+          "cadence": "per_gate",
+          "last_reviewed": null,
+          "band": "NOT YET SCORED",
+          "band_reason": "No renewal cycle has run yet.",
+          "history": []
+        },
+        {
+          "metric": "price_to_actual_variance_pct",
+          "definition": "Gap between quoted/estimated unit cost and the actual invoiced cost after an order completes (roles/04 section 1).",
+          "source": "data/deal-*.json vs supplier invoices, recomputed by seat 7",
+          "value": null,
+          "status": "UNKNOWN",
+          "target": "at or below 5% average variance",
+          "cadence": "per_10_events",
+          "last_reviewed": null,
+          "band": "NOT YET SCORED",
+          "band_reason": "No renewal cycle has run yet.",
+          "history": []
+        },
+        {
+          "metric": "rfq_line_match_rate_vs_buyer_schedule",
+          "definition": "Share of item lines in a supplier RFQ whose part number and quantity match the buyer's own line-item schedule (pricing sheet) when checked by seat 7.",
+          "source": "each supplier RFQ draft in drafts/ vs the buyer's own line-item schedule or pricing sheet (from inbox/ or the notice attachments)",
+          "value": null,
+          "status": "UNKNOWN",
+          "target": "100%",
+          "cadence": "per_gate",
+          "last_reviewed": null,
+          "band": "NOT YET SCORED",
+          "band_reason": "No renewal cycle has run yet.",
+          "history": []
+        }
+      ]
+    },
+    "seat-05-proposal-quality": {
+      "role_file": "roles/05-proposal-quality.md",
+      "metrics": [
+        {
+          "metric": "packet_defect_catch_rate",
+          "definition": "Share of packet defects (mismatched price, missing form, stale decision card) caught at seat 3's own gate review versus caught later, after release.",
+          "source": "review/gate-log.md",
+          "value": null,
+          "status": "UNKNOWN",
+          "target": "at or above 95% caught pre-release",
+          "cadence": "per_gate",
+          "last_reviewed": null,
+          "band": "NOT YET SCORED",
+          "band_reason": "No renewal cycle has run yet.",
+          "history": []
+        }
+      ]
+    },
+    "seat-06-fulfillment-collections": {
+      "role_file": "roles/06-fulfillment-collections.md",
+      "metrics": [
+        {
+          "metric": "on_time_delivery_rate",
+          "definition": "Share of orders delivered by the promised date (roles/06 section 1).",
+          "source": "data/deal-*.json delivery records",
+          "value": null,
+          "status": "UNKNOWN",
+          "target": "at or above 90%",
+          "cadence": "per_10_events",
+          "last_reviewed": null,
+          "band": "NOT YET SCORED",
+          "band_reason": "No renewal cycle has run yet.",
+          "history": []
+        },
+        {
+          "metric": "acceptance_rate_first_delivery",
+          "definition": "Share of orders accepted by the buyer on first delivery with no correction needed (roles/06 section 1).",
+          "source": "data/deal-*.json acceptance records",
+          "value": null,
+          "status": "UNKNOWN",
+          "target": "at or above 95%",
+          "cadence": "per_10_events",
+          "last_reviewed": null,
+          "band": "NOT YET SCORED",
+          "band_reason": "No renewal cycle has run yet.",
+          "history": []
+        },
+        {
+          "metric": "invoice_accuracy_rate",
+          "definition": "Share of invoices accepted without correction (roles/06 section 1).",
+          "source": "data/deal-*.json invoice records",
+          "value": null,
+          "status": "UNKNOWN",
+          "target": "at or above 95%",
+          "cadence": "per_10_events",
+          "last_reviewed": null,
+          "band": "NOT YET SCORED",
+          "band_reason": "No renewal cycle has run yet.",
+          "history": []
+        },
+        {
+          "metric": "days_acceptance_to_cash",
+          "definition": "Days from buyer acceptance to cash actually collected (roles/06 section 1).",
+          "source": "data/deal-*.json payment records",
+          "value": null,
+          "status": "UNKNOWN",
+          "target": "at or below the buyer's stated term (e.g. net 30) plus 5 days",
+          "cadence": "per_10_events",
+          "last_reviewed": null,
+          "band": "NOT YET SCORED",
+          "band_reason": "No renewal cycle has run yet.",
+          "history": []
+        }
+      ]
+    },
+    "seat-07-quality-financial-controller": {
+      "role_file": "roles/07-quality-financial-controller.md",
+      "note": "Reviewed by seat 1, with a cold methodology check available from seat 3. Seat 7 never bands itself; seat 1 scores these metrics.",
+      "metrics": [
+        {
+          "metric": "finding_confirmation_rate",
+          "definition": "Share of seat 7's reported findings that seat 1 or a seat-3 cold re-check confirms as real errors, not miscalculation.",
+          "source": "review/gate-log.md audit confirmations",
+          "value": null,
+          "status": "UNKNOWN",
+          "target": "at or above 90%",
+          "cadence": "monthly",
+          "last_reviewed": null,
+          "band": "NOT YET SCORED",
+          "band_reason": "No renewal cycle has run yet.",
+          "history": []
+        },
+        {
+          "metric": "catch_rate_before_owner",
+          "definition": "Of errors eventually discovered in anything shown to the owner, the share seat 7 caught before versus after.",
+          "source": "memory/decisions-log.md and post-hoc error log",
+          "value": null,
+          "status": "UNKNOWN",
+          "target": "trending upward; no fixed target in the first 2 renewal cycles (new metric, see roles/07 section 28)",
+          "cadence": "monthly",
+          "last_reviewed": null,
+          "band": "NOT YET SCORED",
+          "band_reason": "No renewal cycle has run yet.",
+          "history": []
+        },
+        {
+          "metric": "audit_coverage_pct",
+          "definition": "Share of active deal files and draft communications with a dated seat-7/seat-8 review before their next gate.",
+          "source": "review/gate-log.md",
+          "value": null,
+          "status": "UNKNOWN",
+          "target": "100% - no file reaches G2+ with zero independent audit",
+          "cadence": "per_gate",
+          "last_reviewed": null,
+          "band": "NOT YET SCORED",
+          "band_reason": "No renewal cycle has run yet.",
+          "history": []
+        },
+        {
+          "metric": "audit_turnaround_hours",
+          "definition": "Time from being assigned an audit to returning a result.",
+          "source": "task timestamps in review/gate-log.md",
+          "value": null,
+          "status": "UNKNOWN",
+          "target": "at or below 24 hours, or sooner if the owner's decision window is shorter",
+          "cadence": "per_gate",
+          "last_reviewed": null,
+          "band": "NOT YET SCORED",
+          "band_reason": "No renewal cycle has run yet.",
+          "history": []
+        }
+      ]
+    },
+    "seat-08-communications-compliance": {
+      "role_file": "roles/08-communications-compliance.md",
+      "note": "Reviewed by seat 3 for compliance judgment calls, audited by seat 7 for KPI accuracy. Seat 8 never clears its own drafts.",
+      "metrics": [
+        {
+          "metric": "zero_leak_count",
+          "definition": "Count of any Mode 3 privacy leak, explicit or indirect, that reached an actual recipient after a seat-8 PASS.",
+          "source": "review/leak_check.py runs + seat-8 review records",
+          "value": null,
+          "status": "UNKNOWN",
+          "target": "zero, always - any value above zero is an automatic REPLACE signal",
+          "cadence": "continuous",
+          "last_reviewed": null,
+          "band": "NOT YET SCORED",
+          "band_reason": "No renewal cycle has run yet.",
+          "history": []
+        },
+        {
+          "metric": "gate_compliance_pct",
+          "definition": "Share of outbound sends with a dated seat-8 PASS record for the exact version sent.",
+          "source": "seat-8 review records vs the sent-mail log",
+          "value": null,
+          "status": "UNKNOWN",
+          "target": "100%",
+          "cadence": "monthly",
+          "last_reviewed": null,
+          "band": "NOT YET SCORED",
+          "band_reason": "No renewal cycle has run yet.",
+          "history": []
+        },
+        {
+          "metric": "factual_accuracy_catch_rate",
+          "definition": "Of factual mismatches eventually discovered in anything sent or shown to the owner, the share seat 8 caught before versus after.",
+          "source": "memory/decisions-log.md and post-hoc error log",
+          "value": null,
+          "status": "UNKNOWN",
+          "target": "trending upward; no fixed target in the first 2 renewal cycles",
+          "cadence": "monthly",
+          "last_reviewed": null,
+          "band": "NOT YET SCORED",
+          "band_reason": "No renewal cycle has run yet.",
+          "history": []
+        },
+        {
+          "metric": "review_turnaround_hours",
+          "definition": "Time from a draft being submitted for review to a PASS/BLOCK/FLAG result.",
+          "source": "seat-8 review record timestamps",
+          "value": null,
+          "status": "UNKNOWN",
+          "target": "at or below 4 hours, or sooner for same-day deadlines",
+          "cadence": "continuous",
+          "last_reviewed": null,
+          "band": "NOT YET SCORED",
+          "band_reason": "No renewal cycle has run yet.",
+          "history": []
+        },
+        {
+          "metric": "false_block_rate",
+          "definition": "Share of seat 8's BLOCK verdicts later confirmed as overcautious rather than a real problem.",
+          "source": "seat-1 / seat-3 confirmation of BLOCK verdicts",
+          "value": null,
+          "status": "UNKNOWN",
+          "target": "at or below 15%",
+          "cadence": "monthly",
+          "last_reviewed": null,
+          "band": "NOT YET SCORED",
+          "band_reason": "No renewal cycle has run yet.",
+          "history": []
+        }
+      ]
+    }
+  },
+  "_template_note": "Starting state: no metric scored yet. Seat 7 fills value, band, last_reviewed and history at the first renewal."
+}

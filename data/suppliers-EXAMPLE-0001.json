@@ -1,0 +1,44 @@
+{
+  "_note": "SYNTHETIC EXAMPLE - not a real deal. All names, emails and phones are fictional.",
+  "deal": "EXAMPLE-INF-001",
+  "read_at": "2027-01-12 America/Chicago",
+  "note": "'company_site' means the company's own page; 'directory' means a third-party listing that must be confirmed. Nothing here is a quote.",
+  "suppliers": [
+    {
+      "name": "Supplier A",
+      "area": "local (two yards)",
+      "phone": "555-0100",
+      "email": "supplier-a@example.com",
+      "quote_method": "email or phone",
+      "delivers": "page says it delivers this item locally",
+      "source": "https://example.com/supplier-a",
+      "source_type": "company_site",
+      "rank": 1,
+      "why": "Local stock and own delivery page."
+    },
+    {
+      "name": "Supplier B",
+      "area": "local",
+      "phone": "555-0101",
+      "email": "supplier-b@example.com",
+      "quote_method": "email or web form; quotes only inside the metro area",
+      "delivers": "directory says local delivery; confirm",
+      "source": "https://example.com/supplier-b",
+      "source_type": "company_site",
+      "rank": 2,
+      "why": "Specialist house; minimum order stated on its contact page."
+    },
+    {
+      "name": "Supplier C",
+      "area": "out of state, ships nationally",
+      "phone": "555-0102",
+      "email": "supplier-c@example.com",
+      "quote_method": "web quote",
+      "delivers": "freight to the ZIP code must be asked",
+      "source": "https://example.com/supplier-c",
+      "source_type": "company_site",
+      "rank": 3,
+      "why": "Backup; price must include freight."
+    }
+  ]
+}

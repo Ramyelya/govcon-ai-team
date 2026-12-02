@@ -1,0 +1,56 @@
+{
+  "_note": "SYNTHETIC EXAMPLE - not a real deal. Replace these rows with real opportunities; keep the field names.",
+  "_about": "The one list. Stages: TRIAGE, PRICING, READY_FOR_REVIEW, SUBMITTED, EXECUTION. Seat 1 owns it and refreshes it every session. Waiting on a supplier or an agency never stops the search.",
+  "updated_at": "2027-01-12 17:00 America/Chicago (SYNTHETIC)",
+  "targets": {
+    "TRIAGE": 10,
+    "PRICING": 3,
+    "READY_FOR_REVIEW": 2
+  },
+  "targets_note": "starting targets; adjustable by the owner; always capped by cash and execution capacity",
+  "cash_cap": null,
+  "cash_cap_status": "UNCONFIRMED - ask the owner at the first bid decision",
+  "execution_capacity": 1,
+  "execution_capacity_status": "assumed until the owner states it",
+  "rows": [
+    {
+      "key": "EXAMPLE-INF-001",
+      "title": "Example item EX-100, 30 units, Example City Purchasing",
+      "stage": "PRICING",
+      "status": "HOLD",
+      "next_date": "2027-01-14 09:00 America/Chicago",
+      "action_owner": "seat 4 (quotes) / owner (approve emails)",
+      "waiting_on": "suppliers: written quotes",
+      "biggest_missing": "written delivered quote with stock hold answer",
+      "decision_needed_now": "approve the three quote-request emails after the seat-8 PASS",
+      "changes_decision": true,
+      "file": "data/deal-EXAMPLE-0001.json"
+    },
+    {
+      "key": "EXAMPLE-INF-002",
+      "title": "Named-brand part BV-2, 1,200 pcs (brand-locked)",
+      "stage": "TRIAGE",
+      "status": "RESEARCH",
+      "next_date": "2027-01-14 America/Chicago (questions close)",
+      "action_owner": "seat 2",
+      "waiting_on": "",
+      "biggest_missing": "screening (Mode 1) and an authorized dealer",
+      "decision_needed_now": "none for the owner; seat 2 screens it",
+      "changes_decision": false,
+      "file": "(none yet)"
+    },
+    {
+      "key": "EXAMPLE-ITB-001",
+      "title": "Formal ITB requiring 3 prior prime contracts",
+      "stage": "TRIAGE",
+      "status": "PASS",
+      "next_date": "2027-02-01 America/Chicago",
+      "action_owner": "seat 2 (watch for re-issue or a teaming path, readiness R26)",
+      "waiting_on": "",
+      "biggest_missing": "mandatory past performance the company does not have",
+      "decision_needed_now": "none: PASS",
+      "changes_decision": false,
+      "file": "(none)"
+    }
+  ]
+}

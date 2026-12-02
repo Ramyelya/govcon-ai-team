@@ -1,0 +1,146 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GovCon handoff",
+  "type": "object",
+  "required": [
+    "deal_key",
+    "from_role",
+    "to_role",
+    "status",
+    "executive_summary",
+    "decision_and_scope",
+    "evidence",
+    "action_and_owner",
+    "fields_to_confirm",
+    "approval_status",
+    "revision"
+  ],
+  "properties": {
+    "deal_key": {
+      "type": "string",
+      "description": "jurisdiction/issuing office/notice id/packet version"
+    },
+    "revision": {
+      "type": "string"
+    },
+    "from_role": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 6
+    },
+    "to_role": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 6
+    },
+    "status": {
+      "enum": [
+        "RESEARCH",
+        "HOLD",
+        "READY FOR HUMAN REVIEW",
+        "PASS",
+        "SUBMITTED WITH RECEIPT",
+        "AWARDED FOR REVIEW",
+        "IN DELIVERY",
+        "INVOICED",
+        "CLOSED"
+      ]
+    },
+    "executive_summary": {
+      "type": "string",
+      "minLength": 20
+    },
+    "decision_and_scope": {
+      "type": "string"
+    },
+    "evidence": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "fact",
+          "url",
+          "checked_at",
+          "status"
+        ],
+        "properties": {
+          "fact": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          },
+          "checked_at": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "verified",
+              "reported",
+              "assumed",
+              "disputed",
+              "missing"
+            ]
+          }
+        }
+      }
+    },
+    "action_and_owner": {
+      "type": "object",
+      "required": [
+        "next_action",
+        "owner",
+        "latest_safe_time"
+      ],
+      "properties": {
+        "next_action": {
+          "type": "string"
+        },
+        "owner": {
+          "type": "string"
+        },
+        "latest_safe_time": {
+          "type": "string"
+        }
+      }
+    },
+    "fields_to_confirm": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "unresolved_mandatory": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "approval_status": {
+      "enum": [
+        "NONE",
+        "AWAITING OWNER CONFIRMATION",
+        "APPROVED",
+        "INVALIDATED_REAPPROVAL_REQUIRED"
+      ]
+    },
+    "pipeline_stage": {
+      "enum": [
+        "TRIAGE",
+        "PRICING",
+        "READY_FOR_REVIEW",
+        "SUBMITTED",
+        "EXECUTION"
+      ]
+    },
+    "parties": {
+      "type": "object",
+      "description": "buyer, contract_with, payer, our_supplier, our_role (PRIME | SUPPLIER_TO_PRIME | SUBCONTRACTOR), delivery_responsible, acceptance_by, warranty_responsible, payment_terms, acceptance_terms, flowdowns. UNKNOWN only as {value, who, by}."
+    },
+    "supply": {
+      "type": "object",
+      "description": "primary and alternate supplier; evidence levels for price, stock and reservation, each one of NONE, PUBLISHED, VERBAL, WRITTEN_OFFER, CONFIRMED_HOLD, PO_ACKNOWLEDGED"
+    }
+  }
+}

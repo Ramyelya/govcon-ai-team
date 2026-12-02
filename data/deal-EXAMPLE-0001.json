@@ -1,0 +1,122 @@
+{
+  "_note": "SYNTHETIC EXAMPLE - not a real deal",
+  "deal_key": "TX-HOU/Example City Purchasing/EXAMPLE-INF-001/v1",
+  "revision": "notice page read 2027-01-12 (SYNTHETIC)",
+  "from_role": 4,
+  "to_role": 1,
+  "status": "HOLD",
+  "executive_summary": "SYNTHETIC EXAMPLE - not a real deal. Open informal bid from Example City Purchasing for 30 units of the example item (model EX-100) plus a separate freight line. HOLD: the grade is not stated, the informal terms are unread and no written delivered quote exists. Demand is real in the example: the same buyer bought this item family four times this year.",
+  "decision_and_scope": "HOLD. Scope: line 1 = 30 each, example item model EX-100, new, unused, commercial grade, free from dents, corrosion and warping; line 2 = FREIGHT/SHIPPING, 1 each (priced separately). Delivered to Example City Warehouse, ZIP 00000, business hours. Bid due 2027-01-15 12:00 CST; questions due 2027-01-14.",
+  "evidence": [
+    {
+      "fact": "Notice EXAMPLE-INF-001 open, informal bid, 30 units (SYNTHETIC)",
+      "url": "https://example.com/portal/notices/EXAMPLE-INF-001",
+      "checked_at": "2027-01-12 11:25 America/Chicago",
+      "status": "verified"
+    },
+    {
+      "fact": "Public catalog lists model EX-100 Grade A at $500.00 per unit, 25 lb (benchmark, not a quote; SYNTHETIC)",
+      "url": "https://example.com/catalog/ex-100",
+      "checked_at": "2027-01-12 11:21 America/Chicago",
+      "status": "reported"
+    },
+    {
+      "fact": "Freight $400 and handling $100 are placeholders (SYNTHETIC)",
+      "url": "data/deal-EXAMPLE-0001.json#numbers",
+      "checked_at": "2027-01-12",
+      "status": "assumed"
+    },
+    {
+      "fact": "Grade not stated in notice",
+      "url": "https://example.com/portal/notices/EXAMPLE-INF-001",
+      "checked_at": "2027-01-12 11:25 America/Chicago",
+      "status": "missing"
+    },
+    {
+      "fact": "Informal General Terms attachment not readable without a portal session",
+      "url": "https://example.com/portal/notices/EXAMPLE-INF-001",
+      "checked_at": "2027-01-12 11:25 America/Chicago",
+      "status": "missing"
+    },
+    {
+      "fact": "Same buyer bought this item family 4 times this year (EXAMPLE-INF-003, -006, -009 and this notice); prices not public (SYNTHETIC)",
+      "url": "https://example.com/portal/closed",
+      "checked_at": "2027-01-12 11:40 America/Chicago",
+      "status": "verified"
+    }
+  ],
+  "action_and_owner": {
+    "next_action": "Owner approves the three supplier quote-request emails (after a seat-8 PASS) and opens the notice terms in the portal so seat 3 can read them.",
+    "owner": "the owner",
+    "latest_safe_time": "supplier emails approved by 2027-01-13 09:00; decision boundary 2027-01-14 09:00 America/Chicago",
+    "outbound": false
+  },
+  "fields_to_confirm": [
+    "grade accepted by buyer",
+    "supplier sell unit equals one unit",
+    "written quote valid through 2027-04-15 or later",
+    "freight to ZIP 00000 and unloading requirement",
+    "country of origin",
+    "Informal General Terms text",
+    "owner cash limit",
+    "signer authority"
+  ],
+  "unresolved_mandatory": [
+    "grade unspecified",
+    "Informal General Terms text unread",
+    "origin/Buy-American applicability unknown",
+    "written quote missing"
+  ],
+  "approval_status": "NONE",
+  "pipeline_stage": "PRICING",
+  "parties": {
+    "buyer": "Example City Purchasing, the example agency",
+    "contract_with": "Example City Purchasing",
+    "payer": "Example City Purchasing",
+    "our_role": "PRIME",
+    "our_supplier": {
+      "value": "UNKNOWN",
+      "who": "seat 4, from the written quotes",
+      "by": "2027-01-14 09:00 America/Chicago"
+    },
+    "delivery_responsible": "our company (delivered to the buyer's warehouse, ZIP 00000)",
+    "acceptance_by": {
+      "value": "UNKNOWN",
+      "who": "seat 3, from the Informal General Terms",
+      "by": "2027-01-14 09:00 America/Chicago"
+    },
+    "warranty_responsible": {
+      "value": "UNKNOWN",
+      "who": "seat 3, from the terms; seat 4 asks the supplier for its return terms",
+      "by": "2027-01-14 09:00 America/Chicago"
+    },
+    "payment_terms": {
+      "value": "UNKNOWN",
+      "who": "seat 3, from the terms",
+      "by": "2027-01-14 09:00 America/Chicago"
+    },
+    "acceptance_terms": {
+      "value": "UNKNOWN",
+      "who": "seat 3, from the terms",
+      "by": "2027-01-14 09:00 America/Chicago"
+    },
+    "source": "https://example.com/portal/notices/EXAMPLE-INF-001",
+    "note": "Direct sale to the buyer: if awarded, the order is in our company's name and the distributor is our supplier. No prime contractor."
+  },
+  "supply": {
+    "primary": null,
+    "alternate": null,
+    "evidence": {
+      "price": "PUBLISHED",
+      "stock": "NONE",
+      "reservation": "NONE"
+    },
+    "note": "Only a public list price exists (benchmark). Three email drafts wait for a seat-8 PASS and the owner's approval."
+  },
+  "numbers": {
+    "revenue": 19170.0,
+    "cost": 16275.0,
+    "margin": 0.151,
+    "basis": "SYNTHETIC: draft price 639 x 30; cost = benchmark 500 x 30 + freight 400 + handling 100 + 5% contingency 775"
+  }
+}

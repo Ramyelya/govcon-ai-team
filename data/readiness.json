@@ -1,0 +1,1071 @@
+{
+  "updated_at": "template copy; sources last checked 2026-12-01 America/Chicago - re-check before relying on them",
+  "author_seat": 3,
+  "revision": 1,
+  "company_facts_needed_from_owner": [
+    "What phone number should buyers use for bids? (give it)",
+    "Which email do you read every day for the company? (name the address)",
+    "Is the business bank account in the company's name (not personal)? (yes / no)",
+    "Has the LLC filed its Texas franchise tax report every year? (yes / no / not sure)",
+    "Do you already have a Texas sales and use tax permit for the LLC? (yes / no / not sure)",
+    "Do you already have a City of Houston Beacon Bid account? (yes / no / not sure)",
+    "If yes: was it made with the company email you read every day? (yes / no)",
+    "Do you already have an SAP Business Network (Ariba) account for the LLC? (yes / no / not sure)",
+    "Do you have a filled W-9 for the LLC saved privately? (yes / no)",
+    "Does the LLC have any business insurance today? (yes / no)",
+    "Has the LLC ever sold products to a business or government buyer? (yes / no)",
+    "Do you already have a SAM.gov registration (active, inactive or in progress)? (yes / no / not sure)",
+    "Do you want the team to check certification programs that depend on who owns the company (woman-owned, owner with a disability, service-disabled veteran)? (yes / no) - answer only if you wish"
+  ],
+  "shared_instructions": {
+    "screenshot": "How to send proof safely: on a Windows computer press Windows key + Shift + S, drag a box around the page, then paste it into the chat. Or take a photo with your phone. Before sending, cover any tax number, bank number, Social Security number or password (draw a black box over it or fold the paper). The team only needs to see names, dates, status words and confirmation codes."
+  },
+  "steps": [
+    {
+      "id": "R00",
+      "order": 0,
+      "name": "Company identity card (use the same values in every portal)",
+      "jurisdiction": "company",
+      "what_it_is": "One card with the company's name, address, phone, email and signer, so every portal gets exactly the same values.",
+      "why_needed": "Portals and the IRS compare names and addresses. A small difference (spelling, suite, phone) causes rejections or payment delays. Every portal step uses this card.",
+      "needed_for": [
+        "City of Houston bids",
+        "Harris County bids",
+        "Texas state bids",
+        "federal bids",
+        "getting paid"
+      ],
+      "when": "now",
+      "depends_on": [],
+      "cost": "$0",
+      "time_to_complete": "Minutes (owner confirms two items)",
+      "who": "owner with team guide",
+      "owner_needs_ready": [
+        "confirm the bid phone number",
+        "name the company email the owner reads every day"
+      ],
+      "click_guide": [
+        "Read the card below. Say YES if every line is right, or tell the team what to change.",
+        "Tell the team which phone number buyers should use for bids.",
+        "Tell the team which email you read every day for the company.",
+        "Copy these values exactly into every portal. Never add tax or bank numbers to this card."
+      ],
+      "official_url": "https://www.irs.gov/forms-pubs/about-form-w-9",
+      "source_checked_at": "2026-12-01 America/Chicago",
+      "source_status": "reported",
+      "status": "UNKNOWN",
+      "receipt": null,
+      "expires": null,
+      "notes": "Source: memory/company-profile.md (filled from the owner's own formation and IRS documents; the documents stay with the owner). Label the card reported until the team has seen the documents itself. Exception to 'same name everywhere': on the W-9 of a single-member LLC that is a disregarded entity, line 1 is the owner's own name and the LLC name goes on line 2 (see R05). If the ZIP code crosses county lines, take the county from the owner's documents and have the owner confirm it.",
+      "card": {
+        "legal_name": "{{LEGAL_NAME}} (exactly as on the IRS EIN letter; use it in SAM.gov and every other portal)",
+        "street_address": "{{STREET_ADDRESS}}",
+        "county": "{{COUNTY}} (owner to confirm)",
+        "phone": "{{BID_PHONE}} (owner to confirm it is the phone for bids)",
+        "email": "{{COMPANY_EMAIL}} (the company email the owner reads every day)",
+        "signer": "{{SIGNER_NAME}}",
+        "signer_title": "{{SIGNER_TITLE}}",
+        "entity_type": "{{ENTITY_TYPE}} (for example: Texas limited liability company, member-managed, single member)",
+        "federal_tax_classification": "{{TAX_CLASSIFICATION}} (status only, for example: disregarded entity)",
+        "formed": "{{FORMATION_DATE_AND_STATE}}",
+        "tax_and_bank_numbers": "NOT on this card. The owner types them personally from the owner's own documents."
+      }
+    },
+    {
+      "id": "R01",
+      "order": 1,
+      "name": "Texas LLC is active (good standing)",
+      "jurisdiction": "state",
+      "what_it_is": "Check that the LLC is still active in Texas records and has filed its yearly Texas franchise tax report.",
+      "why_needed": "Every buyer (City, County, State, federal) contracts with the LLC by its exact legal name. If the LLC is not active, no registration, bid or payment can go forward. This blocks every other step.",
+      "needed_for": [
+        "City of Houston bids",
+        "Harris County bids",
+        "Texas state bids",
+        "federal bids",
+        "getting paid"
+      ],
+      "when": "now",
+      "depends_on": [
+        "R00"
+      ],
+      "cost": "$0 for the Comptroller status search; $1.00 per search on the Secretary of State SOSPortal",
+      "time_to_complete": "UNKNOWN (a search takes minutes; fixing a problem can take longer)",
+      "who": "owner with team guide",
+      "owner_needs_ready": [
+        "the exact legal name of the LLC as filed with the Texas Secretary of State",
+        "the LLC formation document (Certificate of Formation) if the owner has it"
+      ],
+      "click_guide": [
+        "Open: https://comptroller.texas.gov/taxes/franchise/account-status/search",
+        "You will see three boxes: Taxpayer Number, Entity Name, SOS File Number. Use only Entity Name.",
+        "Type the company's legal name from card R00.",
+        "Click 'Submit', then click the company's name in the results.",
+        "Look for the word ACTIVE next to the right to transact business in Texas.",
+        "Take a screenshot (see shared_instructions.screenshot) and send it to the team. Cover any taxpayer number before sending.",
+        "If you do not see ACTIVE, stop and tell the team."
+      ],
+      "official_url": "https://comptroller.texas.gov/taxes/franchise/account-status/search",
+      "source_checked_at": "2026-12-01 America/Chicago",
+      "source_status": "verified",
+      "status": "UNKNOWN",
+      "receipt": null,
+      "expires": null,
+      "notes": "Verified: the Comptroller search page exists (results load by script, so the exact field labels were not seen by the team; reported field name is 'Right to Transact Business in Texas'). Verified: SOSPortal charges a $1.00 statutory fee per search (https://www.sos.state.tx.us/corp/sosda/index.shtml). Verified: the annual franchise tax report is due May 15, extension to November 15 (Comptroller form 05-141 instructions, https://comptroller.texas.gov/forms/05-141.pdf). Whether the LLC owes any franchise tax is a question for the owner's accountant, not the team. Field labels (Taxpayer Number / Entity Name / SOS File Number, button 'Submit') are reported by seat 2; the page loads by script and seat 3 could not see them. Verified: the Secretary of State launches its new website on Wednesday Dec. 2, 2026 at the same domain, sos.texas.gov (SOS site banner); SOSPortal has replaced SOSDirect. The SOS file number is a public record, but the team still uses the name search."
+    },
+    {
+      "id": "R02",
+      "order": 2,
+      "name": "EIN exists (status only)",
+      "jurisdiction": "federal",
+      "what_it_is": "The EIN is the company's tax number from the IRS. We only need to know: yes, the LLC has one, or no.",
+      "why_needed": "Needed for the W-9, the Texas CMBL vendor list (the Comptroller says an EIN is REQUIRED), the business bank account and SAM.gov. Without it, most vendor setups stop.",
+      "needed_for": [
+        "W-9",
+        "Texas state bids (CMBL)",
+        "federal bids",
+        "getting paid"
+      ],
+      "when": "now",
+      "depends_on": [
+        "R01"
+      ],
+      "cost": "$0 (IRS: 'You never have to pay a fee for an EIN')",
+      "time_to_complete": "Minutes online if eligible (IRS: 'issue your EIN immediately online')",
+      "who": "owner",
+      "owner_needs_ready": [
+        "the IRS EIN confirmation letter (keep it private; do not send it to the team)"
+      ],
+      "click_guide": [
+        "Look in your files for the IRS letter that gave the LLC its EIN.",
+        "If you find it, tell the team only: YES, the LLC has an EIN. Do not send the number.",
+        "If you cannot find it, tell the team: NOT SURE. The team will guide you. Never pay a website to get an EIN."
+      ],
+      "official_url": "https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number",
+      "source_checked_at": "2026-12-01 America/Chicago",
+      "source_status": "verified",
+      "status": "UNKNOWN",
+      "receipt": null,
+      "expires": null,
+      "notes": "Verified on the IRS page: free, issued immediately online, one session, 15-minute inactivity timeout, LLC should be formed with the state first. If the LLC already has an EIN, do NOT apply again. The EIN number must never appear in chat, files or this repo."
+    },
+    {
+      "id": "R03",
+      "order": 3,
+      "name": "City of Houston Beacon Bid account",
+      "jurisdiction": "city",
+      "what_it_is": "Beacon Bid is the free City of Houston website where City bids are posted, questions are asked and e-bids are sent.",
+      "why_needed": "The City says suppliers must register on Beacon Bid to respond to City solicitations. Without it the owner cannot see the full bid package, ask a question or submit an e-bid. Without it no City bid can be entered.",
+      "needed_for": [
+        "City of Houston bids"
+      ],
+      "when": "now",
+      "depends_on": [
+        "R00"
+      ],
+      "cost": "$0 (City guide: 'Beacon Bid is Free for Suppliers')",
+      "time_to_complete": "UNKNOWN (City guide shows 4 short steps and an email confirmation)",
+      "who": "owner with team guide",
+      "owner_needs_ready": [
+        "identity card R00 (legal name, address, phone, company email)"
+      ],
+      "click_guide": [
+        "Do this today, at the same time as R01.",
+        "Open: https://www.beaconbid.com/solicitations/city-of-houston/open",
+        "Click 'Subscribe to Agency'.",
+        "Type the values from card R00: legal name, street address, the phone and the company email.",
+        "For categories, type the words for what you sell, one by one, and pick the matches (for example: metal, industrial supplies, hardware, office supplies, janitorial paper).",
+        "Open your email and click the Beacon confirmation link.",
+        "Then open any open City notice from the Beacon email or the City page.",
+        "Check two things only: (1) you can open the attachment 'Informal General Terms'; (2) you can see the E-Bid screen (the 'Submit E-Bid' button).",
+        "Take a screenshot (see shared_instructions.screenshot) and send it to the team. The screenshot of that page is the receipt.",
+        "DO NOT SUBMIT anything. Do not accept terms for the bid. Stop and wait for the team's checklist and your own approval."
+      ],
+      "official_url": "https://www.houstontx.gov/bizwithhou/supplierportal",
+      "source_checked_at": "2026-12-01 America/Chicago",
+      "source_status": "verified",
+      "status": "UNKNOWN",
+      "receipt": null,
+      "expires": null,
+      "notes": "Verified by seat 3: City Beacon guide https://www.houstontx.gov/bizwithhou/suppliertraining/Supplier_Registration_Beacon.pdf says free, 'Subscribe to Agency', 'No password required, you just need a working email address', 'Access bid/RFP specifications by email'. Reported by seat 2 from City PDFs (seat 3 could not reopen: Respond_to_Solicitations_Beacon.pdf returned 404): a 'Submit E-Bid' button appears in Beacon emails and a confirmation code is shown on submit. The confirmation code, if a bid is ever submitted after approval, is the submission receipt. Confirmed by two seats: Beacon now (download, ask, e-bid); SAP Business Network after award (orders, invoices, payment). Sources: https://www.houstontx.gov/bizwithhou/supplierportal ('register on Beacon Bid... to respond... After the supplier is awarded... a detailed instruction will be provided'), https://www.houstontx.gov/bizwithhou/beacon ('register through SAP Business Network to transact business'), https://www.houstontx.gov/bizwithhou/SupplierTraining.html (1 Register = Beacon, 2 Respond = Beacon, 3 After award = Ariba). (a) download = Beacon; some attachments may need a logged-in session (reported). (b) question = Beacon. (c) informal e-bid = Beacon. (d) get paid = SAP Business Network (R09). beaconbid.com itself needs JavaScript and was not readable by the team (missing). If a notice says otherwise, the notice wins. Depends only on R00 so it runs in parallel with R01; an inactive LLC found in R01 would still stop any bid."
+    },
+    {
+      "id": "R04",
+      "order": 4,
+      "name": "Business bank account (status only)",
+      "jurisdiction": "company",
+      "what_it_is": "A bank account in the LLC's own name, separate from personal money.",
+      "why_needed": "Government buyers pay the company by electronic transfer to the company. SAM.gov asks for banking information for electronic payment. Supplier payments and buyer payments should run through the LLC.",
+      "needed_for": [
+        "getting paid",
+        "paying suppliers",
+        "federal bids"
+      ],
+      "when": "now",
+      "depends_on": [
+        "R00",
+        "R01",
+        "R02"
+      ],
+      "cost": "UNKNOWN (depends on the bank)",
+      "time_to_complete": "UNKNOWN",
+      "who": "owner",
+      "owner_needs_ready": [
+        "the bank's account letter or voided check in the LLC's name (keep it private; never send numbers to the team)"
+      ],
+      "click_guide": [
+        "Check: do you have a bank account whose name is exactly the company's legal name (card R00)?",
+        "Tell the team only YES or NO. Never send the account or routing number."
+      ],
+      "official_url": "https://www.gsa.gov/small-business/find-opportunities/register-your-business",
+      "source_checked_at": "2026-12-01 America/Chicago",
+      "source_status": "reported",
+      "status": "UNKNOWN",
+      "receipt": null,
+      "expires": null,
+      "notes": "GSA page lists 'Banking information for electronic payment' as something you may need for SAM.gov (verified text). No single official page says a City informal bid needs a bank account at bid time; payment setup happens after award through Ariba (see R09). Status is a yes/no fact from the owner. Bank details are typed by the owner directly into official portals, never into chat."
+    },
+    {
+      "id": "R05",
+      "order": 5,
+      "name": "W-9 form ready",
+      "jurisdiction": "federal",
+      "what_it_is": "The W-9 is a one-page IRS form that tells a buyer the company's legal name, tax type and tax number.",
+      "why_needed": "Buyers ask for it before they can set the company up to be paid. Port Houston, for example, asks new vendors to email a current signed W-9.",
+      "needed_for": [
+        "getting paid",
+        "City of Houston bids",
+        "Harris County bids",
+        "other Houston-area buyers"
+      ],
+      "when": "before first award",
+      "depends_on": [
+        "R00",
+        "R01",
+        "R02"
+      ],
+      "cost": "$0",
+      "time_to_complete": "UNKNOWN (short form)",
+      "who": "owner",
+      "owner_needs_ready": [
+        "the LLC legal name exactly as on IRS records",
+        "the LLC tax classification the owner chose with the IRS (status only)"
+      ],
+      "click_guide": [
+        "Download the current Form W-9: https://www.irs.gov/pub/irs-pdf/fw9.pdf",
+        "Single-member LLC that is a disregarded entity: Line 1 is YOUR OWN NAME (as on your personal tax return), not the company name. Other entity types: ask your accountant.",
+        "Line 2: the LLC's legal name (card R00).",
+        "Line 3a (disregarded single-member LLC owned by one person): tick the box for YOUR own tax type, 'Individual/sole proprietor'. The LLC box is for LLCs that are not disregarded.",
+        "Lines 5 and 6: the street address, city, state and ZIP from card R00.",
+        "Part I number: the IRS says a disregarded single-member LLC enters the OWNER's Social Security number, or the owner's own EIN if the owner has one. If you are not sure which, ask your accountant. Do not tell the team the number.",
+        "Sign and date only when a buyer asks for it. Keep it in a private folder.",
+        "Tell the team only: W-9 READY (yes/no)."
+      ],
+      "official_url": "https://www.irs.gov/forms-pubs/about-form-w-9",
+      "source_checked_at": "2026-12-01 America/Chicago",
+      "source_status": "verified",
+      "status": "UNKNOWN",
+      "receipt": null,
+      "expires": null,
+      "notes": "Verified in the IRS form text https://www.irs.gov/pub/irs-pdf/fw9.pdf (Rev. March 2024): 'A disregarded entity should check the appropriate box for the tax classification of its owner. Enter the owner's name on line 1'; Part I: 'If you are a single-member LLC that is disregarded as an entity separate from its owner, enter the owner's SSN (or EIN, if the owner has one)'; 'The TIN provided must match the name given on line 1'. IRS requester instructions https://www.irs.gov/instructions/iw9: 'the owner's name on line 1, and the disregarded entity's name is entered on line 2'. This differs from SAM.gov, which registers the LLC itself under its own legal name; both are correct for their own forms. Which number the owner uses is the owner's and the owner's accountant's call; the team gives no tax advice. The filled W-9 never enters this repo."
+    },
+    {
+      "id": "R06",
+      "order": 6,
+      "name": "Texas sales and use tax permit",
+      "jurisdiction": "state",
+      "what_it_is": "A free permit from the Texas Comptroller for businesses that sell taxable goods in Texas.",
+      "why_needed": "A Texas resale certificate requires a Texas sales tax permit number. Without the permit the company may pay sales tax to suppliers on goods it resells, which eats the margin.",
+      "needed_for": [
+        "buying supplies tax-free for resale",
+        "City of Houston bids",
+        "Texas state bids"
+      ],
+      "when": "now",
+      "depends_on": [
+        "R00",
+        "R01"
+      ],
+      "cost": "$0 ('There is no fee for the permit, but you may be required to post a security bond')",
+      "time_to_complete": "UNKNOWN",
+      "who": "owner with team guide",
+      "owner_needs_ready": [
+        "NOT READY TO FOLLOW YET: the exact document list for the online application was not verified by the team",
+        "card R00 values"
+      ],
+      "click_guide": [
+        "First only check: do you already have a Texas sales tax permit for the LLC? Look for a paper permit or a Comptroller letter. Tell the team YES or NO.",
+        "If NO: wait. The team will verify the document list for the online application before you start (step marked not ready to follow yet)."
+      ],
+      "official_url": "https://comptroller.texas.gov/taxes/sales/faq/permit.php",
+      "source_checked_at": "2026-12-01 America/Chicago",
+      "source_status": "verified",
+      "status": "UNKNOWN",
+      "receipt": null,
+      "expires": null,
+      "notes": "Verified duties of a permit holder: post the permit, collect tax on taxable sales, file returns on time even with no sales, keep records. Note: the City of Houston is exempt from many taxes and gives vendors a Tax Exemption Certificate for taxable items (City T&C page, verified). Whether the LLC must collect tax on a given sale is a question for an accountant; the team does not give tax advice. The paper application is Form AP-201 and the instructions are AP-220 (Comptroller forms page https://comptroller.texas.gov/taxes/sales/forms, verified); the team will read AP-220 to list the documents before the owner applies."
+    },
+    {
+      "id": "R07",
+      "order": 7,
+      "name": "Texas resale certificate (Form 01-339)",
+      "jurisdiction": "state",
+      "what_it_is": "Form 01-339 is the Texas paper you give a supplier so you do not pay sales tax on goods you will resell.",
+      "why_needed": "Lets the company buy supplies for a government order without paying Texas sales tax to the supplier. It requires the 11-digit Texas sales tax permit number, so R06 must come first.",
+      "needed_for": [
+        "buying supplies tax-free for resale"
+      ],
+      "when": "before first award",
+      "depends_on": [
+        "R00",
+        "R06"
+      ],
+      "cost": "$0",
+      "time_to_complete": "UNKNOWN (one page per supplier, or one blanket certificate)",
+      "who": "owner",
+      "owner_needs_ready": [
+        "Texas sales tax permit (from R06)",
+        "the supplier's name and address"
+      ],
+      "click_guide": [
+        "Download the form: https://comptroller.texas.gov/forms/01-339.pdf",
+        "Use the FRONT side (Resale Certificate). The back side is for exempt organizations, not for us.",
+        "Fill in the LLC name, address and permit number yourself. Describe the items, for example: industrial supplies for resale.",
+        "Sign and date it. Give it to the supplier only when you place a real order that you approved.",
+        "Keep a copy in a private folder. The team only records: certificate given to supplier X on date Y."
+      ],
+      "official_url": "https://comptroller.texas.gov/taxes/sales/faq/resale.php",
+      "source_checked_at": "2026-12-01 America/Chicago",
+      "source_status": "verified",
+      "status": "UNKNOWN",
+      "receipt": null,
+      "expires": null,
+      "notes": "Verified: Form 01-339, Texas Sales and Use Tax Resale Certificate; permit number must contain 11 digits; seller keeps it four years; a blanket certificate is allowed when all purchases are for resale. The form warns that misuse is a criminal offense: only use it for items you truly resell."
+    },
+    {
+      "id": "R08",
+      "order": 8,
+      "name": "NAICS codes and buyer category codes",
+      "jurisdiction": "federal",
+      "what_it_is": "NAICS codes are standard 6-digit numbers that describe what a business does; buyers also use their own product codes (NIGP, Texas class and item codes).",
+      "why_needed": "Needed early: the SAM.gov registration's Goods and Services section asks for NAICS codes. Portals also use codes to send bid alerts; wrong codes mean missed alerts.",
+      "needed_for": [
+        "City of Houston bids",
+        "Harris County bids",
+        "Texas state bids",
+        "federal bids"
+      ],
+      "when": "now",
+      "depends_on": [],
+      "cost": "$0",
+      "time_to_complete": "UNKNOWN",
+      "who": "team",
+      "owner_needs_ready": [
+        "a short list of the product types the owner wants to sell"
+      ],
+      "click_guide": [
+        "The team proposes the list below. You say YES (these are the products I want to sell) or tell us what to change.",
+        "In SAM.gov Goods and Services, enter the primary code first, then the others."
+      ],
+      "official_url": "https://www.census.gov/naics/",
+      "source_checked_at": "2026-12-01 America/Chicago",
+      "source_status": "verified",
+      "status": "UNKNOWN",
+      "receipt": null,
+      "expires": null,
+      "notes": "Titles verified by seat 3 from the official 2022 NAICS file https://www.census.gov/naics/2022NAICS/2-6%20digit_2022_Codes.xlsx: 423840 Industrial Supplies Merchant Wholesalers; 423510 Metal Service Centers and Other Metal Merchant Wholesalers; 423710 Hardware Merchant Wholesalers; 424120 Stationery and Office Supplies Merchant Wholesalers; 423990 Other Miscellaneous Durable Goods Merchant Wholesalers; 423390 Other Construction Material Merchant Wholesalers; 424130 Industrial and Personal Service Paper Merchant Wholesalers (janitorial paper). Optional: 423610 Electrical Apparatus and Equipment, Wiring Supplies, and Related Equipment Merchant Wholesalers; 423720 Plumbing and Heating Equipment and Supplies (Hydronics) Merchant Wholesalers. 423490 dropped. Suggested primary (team suggestion, owner decides): the code that matches the first real bids, for example 423510 for metal products, or 423840, the broadest fit for mixed industrial supplies. Primary can be changed at any SAM update. NIGP codes (Harris County R13) and Texas class and item codes (CMBL R14): TEAM TO PREPARE - not verified; the NIGP code book is not openly readable to the team. Caveat (interpretation): on a federal set-aside the contracting officer assigns the item's NAICS (often a manufacturing code) and a reseller's size is judged under the nonmanufacturer rule. The census.gov search page was behind a Cloudflare check (not bypassed). A 2027 NAICS revision is proposed."
+    },
+    {
+      "id": "R09",
+      "order": 9,
+      "name": "City of Houston SAP Business Network (Ariba) account for orders and payment",
+      "jurisdiction": "city",
+      "what_it_is": "SAP Business Network (also called Ariba) is the City of Houston system where suppliers receive purchase orders and send invoices.",
+      "why_needed": "The City says all invoices are submitted through SAP Business Network, and it routes purchase orders only after the supplier accepts the City's Trading Relationship Request. Without it the company cannot be paid by the City.",
+      "needed_for": [
+        "getting paid by the City of Houston"
+      ],
+      "when": "before first award",
+      "depends_on": [
+        "R00",
+        "R01",
+        "R02",
+        "R03"
+      ],
+      "cost": "UNKNOWN (reported: a standard account may be free; enterprise accounts carry SAP fees)",
+      "time_to_complete": "UNKNOWN",
+      "who": "owner with team guide",
+      "owner_needs_ready": [
+        "company legal name and address",
+        "company email",
+        "W-9 (R05)"
+      ],
+      "click_guide": [
+        "Now: only check. Do you already have an SAP Business Network or Ariba account for the company? Tell the team YES, NO or NOT SURE.",
+        "Do not create a new account before an award unless a City notice says so. The City sends instructions after an award or purchase order.",
+        "After an award: wait for the City's email with the Trading Relationship Request. Show it to the team before you click.",
+        "If asked to choose an account type, choose the STANDARD account, not an enterprise account. Enterprise accounts can cost money.",
+        "Accept the City's Trading Relationship Request. Send the team a screenshot. That is the receipt."
+      ],
+      "official_url": "https://www.houstontx.gov/bizwithhou/TandC.html",
+      "source_checked_at": "2026-12-01 America/Chicago",
+      "source_status": "verified",
+      "status": "UNKNOWN",
+      "receipt": null,
+      "expires": null,
+      "notes": "Verified on the City T&C page https://www.houstontx.gov/bizwithhou/TandC.html: 'All invoices shall be submitted through the City's SAP Business Network (Ariba), unless a vendor requests, in writing, an alternate submission and the Chief Procurement Officer approves'. Payment: the same page has two wordings - 'Payment is due thirty (30) days after the City has approved the invoice or after the City has accepted the goods, whichever occurs later' and 'within 30 days after the later of the City's receipt of a proper invoice or receipt of the goods' (Texas Prompt Payment Act, Gov. Code ch. 2251); plan cash on the later reading (invoice approval or acceptance). Acceptance: on the 20th business day after receipt unless the CPO sends a rejection notice. Early-payment discount: 2% if paid in 10 days, 1% if paid in 20 days; opting out needs a written request and written CPO approval. Trading Relationship Request letter (https://www.houstontx.gov/bizwithhou/forms/Accepting%20TRR.pdf) was read but returned 404; its content (standard account allowed; enterprise accounts pay SAP fees) is now REPORTED. Reading confirmed by two seats: Beacon is needed to bid and ask; SAP Business Network is needed after award to receive the order and be paid. If a notice says otherwise, the notice wins."
+    },
+    {
+      "id": "R10",
+      "order": 10,
+      "name": "General liability insurance (check when required)",
+      "jurisdiction": "company",
+      "what_it_is": "Insurance that pays if the company's product or delivery hurts someone or damages property.",
+      "why_needed": "Some government contracts require proof of insurance (a certificate) before work or delivery starts. If a notice requires it at bid time and the company has none, that bid is HOLD or PASS.",
+      "needed_for": [
+        "some City of Houston awards",
+        "some Harris County awards",
+        "some federal awards"
+      ],
+      "when": "before first award",
+      "depends_on": [
+        "R01"
+      ],
+      "cost": "UNKNOWN",
+      "time_to_complete": "UNKNOWN",
+      "who": "owner",
+      "owner_needs_ready": [
+        "any current insurance policy or certificate of insurance for the LLC"
+      ],
+      "click_guide": [
+        "Check: does the LLC have any business insurance today? Tell the team YES or NO.",
+        "Do not buy a policy yet. The team will read each bid's terms and tell you if insurance is required and how much."
+      ],
+      "official_url": "https://www.houstontx.gov/bizwithhou/TandC.html",
+      "source_checked_at": "2026-12-01 America/Chicago",
+      "source_status": "verified",
+      "status": "UNKNOWN",
+      "receipt": null,
+      "expires": null,
+      "notes": "Verified text on the City T&C page includes a clause requiring Commercial General Liability of $1,000,000 each occurrence and $2,000,000 aggregate, plus workers' compensation, employer's liability, auto and umbrella coverage. The page is a library of clauses and does not say which awards use that clause, so whether a small City supply order needs it is UNKNOWN until each notice's terms are read. The same page also contains bond clauses that appear to be for construction-type work. Harris County training covered insurance and bonds (HMSDC recap, reported). Cost: UNKNOWN; seat 4 may obtain quotes only if the owner asks. Also on that clause (verified): Automobile Liability $1,000,000 combined single limit, and '$10,000,000 for auto driven in the Airfield Operations Area (AOA)'. If applicable, this matters for any delivery that drives onto an airfield: check it on every airport notice."
+    },
+    {
+      "id": "R11",
+      "order": 11,
+      "name": "One-page capability statement",
+      "jurisdiction": "company",
+      "what_it_is": "A one-page sheet that says who the company is, what it sells, its codes and how to contact it.",
+      "why_needed": "Not required for a City informal bid. Useful for buyer events, County and school district introductions, and the federal SBS profile, which has a field for a capability statement link.",
+      "needed_for": [
+        "networking with buyers",
+        "federal bids (SBS profile)"
+      ],
+      "when": "optional",
+      "depends_on": [
+        "R00",
+        "R01",
+        "R08"
+      ],
+      "cost": "$0",
+      "time_to_complete": "UNKNOWN",
+      "who": "team",
+      "owner_needs_ready": [
+        "company logo if any",
+        "company email, phone, website if any",
+        "yes/no answers on past sales and certifications"
+      ],
+      "click_guide": [
+        "No action now. Seat 5 drafts it. Seat 3 checks every claim.",
+        "You read it and say: every sentence is true (yes/no). Nothing goes out without your approval."
+      ],
+      "official_url": "https://www.sba.gov/counseling/how-to-win-contracts",
+      "source_checked_at": "2026-12-01 America/Chicago",
+      "source_status": "reported",
+      "status": "UNKNOWN",
+      "receipt": null,
+      "expires": null,
+      "notes": "No official page sets a required format. SBS profiles show a 'Capabilities statement link' field (SBA Small Business Search profiles, verified). A new company has no past performance: the statement must not invent any, borrow a supplier's record or claim a certification it does not hold. The City lists 'Meet the Buyer' events on its Supplier Training page; attending is the owner's decision."
+    },
+    {
+      "id": "R12",
+      "order": 12,
+      "name": "Watch Texas state bids on ESBD (Texas SmartBuy)",
+      "jurisdiction": "state",
+      "what_it_is": "The Electronic State Business Daily (ESBD) on txsmartbuy.gov is the free Texas website where state agencies and some local buyers post bids.",
+      "why_needed": "This is where Texas state bids are found. No sign-in is needed to look, so the team can screen state leads today.",
+      "needed_for": [
+        "Texas state bids"
+      ],
+      "when": "now",
+      "depends_on": [],
+      "cost": "$0",
+      "time_to_complete": "UNKNOWN (no registration needed to search)",
+      "who": "team",
+      "owner_needs_ready": [],
+      "click_guide": [
+        "No action for you. Seat 2 searches ESBD each week and brings you only screened leads."
+      ],
+      "official_url": "https://www.txsmartbuy.gov/esbd",
+      "source_checked_at": "2026-12-01 America/Chicago",
+      "source_status": "verified",
+      "status": "UNKNOWN",
+      "receipt": null,
+      "expires": null,
+      "notes": "Verified on the ESBD page: 'View any solicitation... Sign in is NOT required' and 'For instructions on submitting bid responses, please review the posting entity's solicitation'. Each state agency sets its own response method. ESBD does not replace each local buyer's own portal."
+    },
+    {
+      "id": "R13",
+      "order": 13,
+      "name": "Harris County Bonfire supplier registration",
+      "jurisdiction": "county",
+      "what_it_is": "Bonfire is the website Harris County uses to post bids, send alerts and receive bids online.",
+      "why_needed": "Registration is needed to download Harris County bid documents and to get alerts by product code. Harris County posts informal purchases of $100,000 or less there.",
+      "needed_for": [
+        "Harris County bids"
+      ],
+      "when": "after first City bid",
+      "depends_on": [
+        "R00",
+        "R01",
+        "R08"
+      ],
+      "cost": "$0 ('There is no cost to register as a supplier')",
+      "time_to_complete": "UNKNOWN",
+      "who": "owner with team guide",
+      "owner_needs_ready": [
+        "company legal name, address, email, phone",
+        "the NIGP codes the team chooses (R08)"
+      ],
+      "click_guide": [
+        "Do this after the first City bid is done.",
+        "Open: https://harriscountytx.bonfirehub.com/portal/ (Harris County's portal, now run by Euna Procurement, formerly Bonfire).",
+        "Click Register and create the supplier account with the values on card R00.",
+        "Choose the NIGP codes the team gives you (team to prepare).",
+        "Take a screenshot (see shared_instructions.screenshot) and send it to the team."
+      ],
+      "official_url": "https://harriscountytx.bonfirehub.com/portal/",
+      "source_checked_at": "2026-12-01 America/Chicago",
+      "source_status": "verified",
+      "status": "UNKNOWN",
+      "receipt": null,
+      "expires": null,
+      "notes": "Verified: https://harriscountytx.bonfirehub.com/portal/ shows 'Procurement Portal - Harris County' with Euna Solutions support. Verified on County pages: free, alerts by NIGP code, informal purchases of $100,000 or less posted there. NIGP codes: team to prepare. Harris County rules are separate from City rules."
+    },
+    {
+      "id": "R14",
+      "order": 14,
+      "name": "Texas CMBL (Centralized Master Bidders List)",
+      "jurisdiction": "state",
+      "what_it_is": "The CMBL is the Texas Comptroller's list of vendors that state buyers use to email bid invitations.",
+      "why_needed": "Being on it means state agencies can find and invite the company by product code. The Comptroller says a vendor is NOT required to be on the CMBL to do business with Texas, so it is a marketing list, not a gate.",
+      "needed_for": [
+        "Texas state bids"
+      ],
+      "when": "optional",
+      "depends_on": [
+        "R00",
+        "R01",
+        "R02",
+        "R08"
+      ],
+      "cost": "$70.00 per year (each location registered separately)",
+      "time_to_complete": "UNKNOWN for online; up to 30 working days for mailed applications and checks",
+      "who": "owner with team guide",
+      "owner_needs_ready": [
+        "EIN (entered by the owner only)",
+        "company business structure",
+        "Texas class and item codes (team supplies)",
+        "Texas highway districts where the company can deliver (team suggests Houston area)"
+      ],
+      "click_guide": [
+        "Do this only after the owner decides to chase Texas state bids. It costs $70 each year.",
+        "Open https://comptroller.texas.gov/purchasing/vendor/registration and follow 'Create Profile' to make an eSystems account.",
+        "Choose 'Apply for CMBL'. Enter the class and item codes the team gives you.",
+        "Pay the $70 only after you approve that exact payment.",
+        "Send the team the activation notice (cover any password or number). That is the receipt."
+      ],
+      "official_url": "https://comptroller.texas.gov/purchasing/vendor/cmbl",
+      "source_checked_at": "2026-12-01 America/Chicago",
+      "source_status": "verified",
+      "status": "UNKNOWN",
+      "receipt": null,
+      "expires": null,
+      "notes": "Verified: 'The CMBL annual registration fee is $70'; 'A vendor is not required to be on the CMBL to do business with the State of Texas' (CMBL FAQ https://comptroller.texas.gov/purchasing/vendor/cmbl/faq.php); EIN REQUIRED and Social Security numbers not accepted (registration page); no two-year option; refund less up to $10 if withdrawn within 10 working days. Spending $70 is an owner decision."
+    },
+    {
+      "id": "R15",
+      "order": 15,
+      "name": "Texas Form 1295 (Certificate of Interested Parties), only if a contract needs it",
+      "jurisdiction": "state",
+      "what_it_is": "An online disclosure form from the Texas Ethics Commission that some Texas public buyers require when the company signs certain contracts.",
+      "why_needed": "A Texas governmental entity may not enter into certain contracts unless the company files Form 1295 when it submits the signed contract. If a contract requires it and it is missing, the contract cannot be signed.",
+      "needed_for": [
+        "some City of Houston awards",
+        "some Harris County awards",
+        "some Texas state awards"
+      ],
+      "when": "before first award",
+      "depends_on": [
+        "R00",
+        "R01"
+      ],
+      "cost": "UNKNOWN",
+      "time_to_complete": "UNKNOWN",
+      "who": "owner with team guide",
+      "owner_needs_ready": [
+        "the contract the buyer sends",
+        "list of interested parties (owner's own knowledge)"
+      ],
+      "click_guide": [
+        "No action now. Seat 3 tells you if a contract needs Form 1295.",
+        "If needed, the team prepares the plain list. You file it yourself on the Texas Ethics Commission site and sign it, because it is made under oath."
+      ],
+      "official_url": "https://www.ethics.texas.gov/filers/state/1295-cert/",
+      "source_checked_at": "2026-12-01 America/Chicago",
+      "source_status": "verified",
+      "status": "UNKNOWN",
+      "receipt": null,
+      "expires": null,
+      "notes": "Verified on the TEC page: the law applies only to a contract that (1) requires an action or vote by the governing body before signing, or (2) has a value of at least $1 million, or (3) is for services that would require a person to register as a lobbyist under Gov. Code ch. 305. Filed through TEC's online application; the printed form with its certification number is signed by an authorized agent and given to the buyer with the signed contract; the buyer acknowledges it within 30 days. Interpretation (labeled): a City of Houston informal bid under $100,000 that does not go to City Council normally does not trigger Form 1295; the notice or contract decides. Fee: none seen, recorded UNKNOWN."
+    },
+    {
+      "id": "R16",
+      "order": 16,
+      "name": "City of Houston OBO certifications (MBE, WBE, SBE, PDBE, DBE, ACDBE)",
+      "jurisdiction": "city",
+      "what_it_is": "The City's Office of Business Opportunity certifies some businesses by owner type or size; certified firms can count toward participation goals on some City contracts.",
+      "why_needed": "Not required to bid. It can help a firm be chosen as a subcontractor on contracts that carry goals. Eligibility depends on facts about the owner that the team must not assume.",
+      "needed_for": [
+        "optional: City of Houston contracts with participation goals"
+      ],
+      "when": "optional",
+      "depends_on": [
+        "R00",
+        "R01"
+      ],
+      "cost": "UNKNOWN",
+      "time_to_complete": "UNKNOWN",
+      "who": "owner",
+      "owner_needs_ready": [
+        "only if the owner chooses to check: ownership and control documents, tax returns, proof of local presence (the City checklist is long)"
+      ],
+      "click_guide": [
+        "No action unless you want it. Tell the team only if you want to check eligibility.",
+        "The team will read the City rules with you. You decide. The team never claims a certification you do not hold."
+      ],
+      "official_url": "https://www.houstontx.gov/obo/certification_overview.html",
+      "source_checked_at": "2026-12-01 America/Chicago",
+      "source_status": "verified",
+      "status": "UNKNOWN",
+      "receipt": null,
+      "expires": null,
+      "notes": "Verified (OBO pages and presentations): local certifications are MBE, WBE, SBE, PDBE; OBO also certifies DBE and ACDBE for US DOT. MBE/WBE/PDBE: at least 51% owned, managed and controlled by a minority person, a woman, or a person with a disability; local presence in Harris, Austin, Brazoria, Chambers, Fort Bend, Galveston, Liberty, Montgomery, San Jacinto or Waller County; must meet SBA size standards (certification_process page). SBE 'applies only to eligible firms in the construction-related industry' (OBO presentation), so it likely does not fit a supply reseller (interpretation). DBE goals apply only to US DOT-assisted contracts; ACDBE is for airport concessions. Status changes: OBO October 2026 newsletter (https://cohips.houstontx.gov/obo/docsandforms/2026-October-Newsletter-102826.pdf) says a court ruling means 'We are now enjoined from MBE certification, MBE compliance, and MBE participation.' A search snippet of the certification page also mentioned a September 26, 2025 pause on new MBE/WBE/SBE applications; the current page text read by the team did not show that notice, so whether new WBE/SBE applications are open is disputed. Eligibility must not be assumed for the owner. Local certifications last three years; DBE/ACDBE renew yearly. Update: the OBO October 2026 newsletter tells firms 'we encourage you to apply for every certification you qualify for' and to ask for expansion to SBE; interpretation: WBE and SBE intake is likely open, but confirm with OBO before relying on it. Federal path (separate layer): SBA certifies Veteran-Owned (VOSB) and Service-Disabled Veteran-Owned (SDVOSB) small businesses for federal set-asides; only if the owner is an eligible veteran (SBA program page not reopened in this session - reported)."
+    },
+    {
+      "id": "R17",
+      "order": 17,
+      "name": "Texas VetHUB certification (former HUB program)",
+      "jurisdiction": "state",
+      "what_it_is": "Texas's free certification for small businesses at least 51% owned and run by an economically disadvantaged Texas-resident service-disabled veteran (20% or higher disability).",
+      "why_needed": "Not required to bid. Only businesses that meet the veteran rule qualify. The old race- and sex-based HUB categories ended in 2025.",
+      "needed_for": [
+        "optional: Texas state bids"
+      ],
+      "when": "optional",
+      "depends_on": [
+        "R00",
+        "R01"
+      ],
+      "cost": "$0 ('To apply for a free VetHUB Certification')",
+      "time_to_complete": "Up to 90 days for review (longer if incomplete); certification good for up to four years",
+      "who": "owner",
+      "owner_needs_ready": [
+        "only if the owner qualifies and chooses: proof of veteran disability rating and ownership documents"
+      ],
+      "click_guide": [
+        "No action unless you are a US veteran with a service-connected disability rating of 20% or more and you want to apply.",
+        "If yes, tell the team. The team reads the rules with you. You decide."
+      ],
+      "official_url": "https://comptroller.texas.gov/purchasing/vendor/hub/certification-process.php",
+      "source_checked_at": "2026-12-01 America/Chicago",
+      "source_status": "verified",
+      "status": "UNKNOWN",
+      "receipt": null,
+      "expires": null,
+      "notes": "Verified: permanent rules in 34 TAC ch. 20, subch. D, div. 1 effective May 12, 2026, replacing emergency rules of Dec. 2, 2025 (VetHUB FAQ https://comptroller.texas.gov/purchasing/vendor/hub/hub-faq.php); owner must be economically disadvantaged and a service-disabled veteran with 20%+ disability; business primarily based in Texas; up to 90 days review; free; up to four years (certification-process page). The Oct 28, 2025 freeze and the Feb 26, 2026 end of regional MOAs were read by seat 3 on the Comptroller's own news releases (https://comptroller.texas.gov/about/media-center/news/20251028-historically-underutilized-business-certification-process-under-review-by-acting-texas-comptroller-1761686774358 and https://comptroller.texas.gov/about/media-center/news/20260226-acting-texas-comptroller-kelly-hancock-announces-expiration-of-regional-moas-following-hub-reform-1772051945352); kept as verified with these links. Do not assume the owner qualifies."
+    },
+    {
+      "id": "R18",
+      "order": 18,
+      "name": "SAM.gov entity registration (federal)",
+      "jurisdiction": "federal",
+      "what_it_is": "SAM.gov is the free US government website where a company registers to bid directly on federal contracts.",
+      "why_needed": "A federal prime contract usually needs an ACTIVE SAM.gov registration when you submit and at award. It is not needed for City, County or State bids. A 'Unique Entity ID only' is lighter but does NOT allow you to bid directly on federal awards.",
+      "needed_for": [
+        "federal bids"
+      ],
+      "when": "before the first federal bid (allow at least ten business days)",
+      "depends_on": [
+        "R00",
+        "R01",
+        "R02",
+        "R04",
+        "R08"
+      ],
+      "cost": "$0 ('There is no charge to get a Unique Entity ID, register your entity, and maintain your entity registration')",
+      "time_to_complete": "Allow at least ten business days after submission (SAM.gov checklist). The IRS taxpayer check can take a few days (reported).",
+      "who": "owner with team guide",
+      "owner_needs_ready": [
+        "Login.gov account (owner only)",
+        "LLC legal name and street address exactly as IRS records (no P.O. box)",
+        "date and state of formation",
+        "EIN and bank details (typed by the owner only)",
+        "NAICS codes (R08)"
+      ],
+      "click_guide": [
+        "Sign in at https://sam.gov with your own Login.gov account.",
+        "Go to Entity Workspace and start a new entity registration, or open your existing entity and choose Update/Renew.",
+        "Complete each section, including Goods and Services (the team gives you the NAICS codes from R08), Points of Contact, Financial Information, and Representations and Certifications.",
+        "Type every name and address exactly as card R00.",
+        "Bank data: you type it yourself. Never send it to the team.",
+        "Representations and certifications: you read and answer every one yourself. They are legal statements. Ask the team to explain any word first.",
+        "When you press Submit, take a screenshot (see shared_instructions.screenshot) and send it to the team. That is the receipt.",
+        "Never pay any company that emails you about SAM. SAM.gov is free."
+      ],
+      "official_url": "https://sam.gov/content/entity-registration",
+      "source_checked_at": "2026-12-01 America/Chicago",
+      "source_status": "verified",
+      "status": "UNKNOWN",
+      "receipt": null,
+      "expires": null,
+      "notes": "Record the status only from a SAM receipt or a screenshot the owner sends. Layer reminder: SAM.gov is federal only and is NOT needed for City, County or State bids; registering early is fine because it takes about two weeks. Verified on SAM.gov: renew every 365 days; UEI-only cannot apply directly for federal awards; checklist https://sam.gov/sites/default/files/2024-11/entity-checklist.pdf: free, at least ten business days, no P.O. box. GSA: 'You do not need to pay a third party' (https://www.gsa.gov/small-business/find-opportunities/register-your-business). A notarized-letter requirement appears only in an old SAM notice (reported); check current rule if SAM asks. Free help: APEX Accelerators."
+    },
+    {
+      "id": "R19",
+      "order": 19,
+      "name": "SBA Small Business Search (SBS) profile",
+      "jurisdiction": "federal",
+      "what_it_is": "SBS is the SBA database federal buyers search to find small businesses; it is filled from your SAM.gov registration.",
+      "why_needed": "Helps federal buyers find the company. It only exists after SAM.gov registration. For a reseller, federal small business set-asides for supplies also bring the nonmanufacturer rule.",
+      "needed_for": [
+        "federal bids"
+      ],
+      "when": "after SAM.gov is active",
+      "depends_on": [
+        "R00",
+        "R18",
+        "R11"
+      ],
+      "cost": "$0 ('SBA will not charge a cost for Small Business Search (SBS) content or profile management')",
+      "time_to_complete": "UNKNOWN",
+      "who": "owner with team guide",
+      "owner_needs_ready": [
+        "active SAM.gov registration (R18)",
+        "capability statement (R11)"
+      ],
+      "click_guide": [
+        "No action until SAM.gov is active.",
+        "Then the team gives you a short text for the capabilities narrative. You approve it and add it yourself.",
+        "The only real SBA phone number for certifications is 1-866-SBA-HELP. Ignore anyone who asks for money for SBS."
+      ],
+      "official_url": "https://search.certifications.sba.gov/",
+      "source_checked_at": "2026-12-01 America/Chicago",
+      "source_status": "verified",
+      "status": "UNKNOWN",
+      "receipt": null,
+      "expires": null,
+      "notes": "Verified: SBA 'How to win contracts' page: SBS (formerly DSBS) is filled from SAM registration. Verified SBA line (https://www.sba.gov/partners/contracting-officials/small-business-procurement/set-aside-procurement): 'The nonmanufacturer rule does not apply to small business set-aside contracts at or below the simplified acquisition threshold, but it does apply to all set-aside contracts under the 8(a), HUBZone, SDVO, and WOSB programs.' Above that threshold, on a small business set-aside for supplies, a reseller must supply a US-made product of a small business manufacturer unless SBA has granted a waiver (13 CFR 121.406). The threshold amount itself is not copied here; verify it on Acquisition.gov when a federal notice is chosen."
+    },
+    {
+      "id": "R20",
+      "order": 20,
+      "name": "Other Houston-area public buyers (separate portals)",
+      "jurisdiction": "county",
+      "what_it_is": "Other local public buyers each run their own vendor websites; registering in one does not register you in another.",
+      "why_needed": "More places to find supply bids near Houston. Each is optional and free to watch where stated.",
+      "needed_for": [
+        "Port Houston bids",
+        "Houston ISD bids",
+        "METRO bids",
+        "City of Pasadena bids",
+        "City of Sugar Land bids"
+      ],
+      "when": "optional",
+      "depends_on": [
+        "R00",
+        "R01",
+        "R05",
+        "R08"
+      ],
+      "cost": "UNKNOWN (Sugar Land guide says registration is free; others not confirmed)",
+      "time_to_complete": "UNKNOWN",
+      "who": "owner with team guide",
+      "owner_needs_ready": [
+        "company legal name, address, email",
+        "W-9 (Port Houston asks for it)",
+        "category codes from R08"
+      ],
+      "click_guide": [
+        "No action now. Seat 2 checks which of these buyers buy our products. Then you pick.",
+        "Houston ISD: https://www.houstonisd.org/community-partnerships/purchasing-services (IonWave e-bidding)",
+        "METRO: https://www.ridemetro.org/about/business-to-business/procurement-opportunities",
+        "City of Pasadena: https://www.pasadenatx.gov/611/Bid-Opportunities",
+        "City of Sugar Land: https://www.sugarlandtx.gov/288/Purchasing",
+        "Port Houston: https://porthouston.com/business/ (Workday Strategic Sourcing)"
+      ],
+      "official_url": "https://www.houstonisd.org/community-partnerships/purchasing-services",
+      "source_checked_at": "2026-12-01 America/Chicago",
+      "source_status": "verified",
+      "status": "UNKNOWN",
+      "receipt": null,
+      "expires": null,
+      "notes": "Opened by seat 3 on the buyers' own domains: HISD - all vendors must register in IonWave; an account does not authorize business, awards need Board approval. METRO - online vendor account; 'transition from the Bonfire to the SAP Ariba platform', two tables of open solicitations. Pasadena - DemandStar registration, or Vendor Application by mail/fax. Sugar Land - Purchasing page links to Vendor Registration; Vendor Guide says registration is free. Port Houston - page fetch failed for seat 3; Workday move and W-9 request come from Port Houston's own PDF seen in search (reported for Port Houston only; seat 2 reports it verified)."
+    },
+    {
+      "id": "R21",
+      "order": 21,
+      "name": "Texas Subcontracting Plan (formerly HUB Subcontracting Plan, HSP)",
+      "jurisdiction": "state",
+      "what_it_is": "A form some Texas state bids require, saying whether the company will do all the work itself or use subcontractors.",
+      "why_needed": "When a state agency decides subcontracting is probable on a contract of $100,000 or more, a bid without a completed plan is not responsive (rejected), even if the company does everything itself.",
+      "needed_for": [
+        "Texas state bids of $100,000 or more"
+      ],
+      "when": "only when a notice requires it",
+      "depends_on": [
+        "R00"
+      ],
+      "cost": "$0",
+      "time_to_complete": "UNKNOWN",
+      "who": "owner with team guide",
+      "owner_needs_ready": [
+        "the notice's subcontracting plan form",
+        "whether the company will use any subcontractor (yes/no)"
+      ],
+      "click_guide": [
+        "No action now. Seat 3 checks every Texas state notice for this form.",
+        "If required, the team fills a draft. You check it and sign it yourself."
+      ],
+      "official_url": "https://comptroller.texas.gov/purchasing/docs/hub-forms/sp-allfms.pdf",
+      "source_checked_at": "2026-12-01 America/Chicago",
+      "source_status": "verified",
+      "status": "UNKNOWN",
+      "receipt": null,
+      "expires": null,
+      "notes": "Verified on the Comptroller form 'State of Texas Subcontracting Plan' Rev. 6/26: required when the agency has determined subcontracting opportunities are probable with VetHUB vendors, for a contract with expected value of $100,000 or more (Gov. Code ch. 2161 subch. F; 34 TAC 20.285); 'Every responding vendor - whether a prime contractor or self-performing with no subcontractors - must submit a complete subcontracting plan.' VetHUB FAQ: rules effective May 2026 streamlined the plan to two methods (self-performing or good-faith effort). Older HSP forms describe notice to 3 HUBs 7 working days before bid; the current form governs. This is a state rule; City of Houston has its own goal programs (R16)."
+    },
+    {
+      "id": "R22",
+      "order": 22,
+      "name": "Notice-specific bid certifications (listed per notice)",
+      "jurisdiction": "state",
+      "what_it_is": "Short forms or checkboxes that a particular City or Texas bid may require, such as an ownership disclosure, anti-boycott statements or a conflict-of-interest questionnaire.",
+      "why_needed": "A missing required form can make a bid non-responsive. Each notice decides which ones apply, so the team lists them per notice.",
+      "needed_for": [
+        "City of Houston bids",
+        "Harris County bids",
+        "Texas state bids"
+      ],
+      "when": "before first City bid",
+      "depends_on": [
+        "R00",
+        "R03"
+      ],
+      "cost": "UNKNOWN",
+      "time_to_complete": "UNKNOWN",
+      "who": "owner with team guide",
+      "owner_needs_ready": [
+        "the owner's own answers to factual questions (relationships with officials, ownership) - only the owner knows them"
+      ],
+      "click_guide": [
+        "No action now. When a notice is chosen, seat 3 lists every form it requires.",
+        "The team explains each question in simple words. You answer from your own knowledge and sign yourself. The team never answers for you."
+      ],
+      "official_url": "https://www.houstontx.gov/bizwithhou/",
+      "source_checked_at": "2026-12-01 America/Chicago",
+      "source_status": "missing",
+      "status": "UNKNOWN",
+      "receipt": null,
+      "expires": null,
+      "notes": "Placeholder. Typical items named from team knowledge, NOT verified in this session: City of Houston ownership/affidavit forms; Texas Government Code anti-boycott verifications (for example ch. 2271 and ch. 2274); Conflict of Interest Questionnaire (Form CIQ, Local Government Code ch. 176). A City informal bid's signature page is a known example. Source for each item will be the notice's own attachments."
+    },
+    {
+      "id": "R23",
+      "order": 23,
+      "name": "DIBBS (DLA Internet Bid Board System) - DoD supply bid portal",
+      "jurisdiction": "federal",
+      "what_it_is": "DIBBS is the Defense Logistics Agency's own site where military supply RFQs/IFBs (not just notices about them) are posted and quoted on. SAM.gov registers the company federally; DIBBS is the separate site where the actual DoD item solicitations live and where a vendor submits a quote.",
+      "why_needed": "For a company that wants to supply products to the military: SAM.gov alone does not let a vendor see or quote DLA item-level RFQs; DIBBS does.",
+      "needed_for": [
+        "DoD / DLA supply bids"
+      ],
+      "when": "after SAM.gov is Active and a CAGE code exists (R18)",
+      "depends_on": [
+        "R00",
+        "R18"
+      ],
+      "cost": "$0",
+      "time_to_complete": "UNKNOWN (DLA guide: enter the CAGE code, assign a Super User, review address DLA pulls from SAM)",
+      "who": "owner with team guide",
+      "owner_needs_ready": [
+        "active SAM.gov registration and CAGE code (R18)",
+        "decide who is the DIBBS 'Super User' for the account (the owner, unless the owner names someone else)"
+      ],
+      "click_guide": [
+        "No action until SAM.gov shows Active and a CAGE code (R18) - DIBBS registration asks for the CAGE code first.",
+        "Go to https://www.dibbs.bsm.dla.mil/, click Vendor Registration, enter the company's CAGE code.",
+        "Review the address DIBBS pulls in from SAM.gov - confirm it matches card R00.",
+        "Assign yourself as the Super User for the account (the person who controls it).",
+        "After that, the team (seat 2) watches DIBBS for supply RFQs that fit the company's products, the same way it watches Beacon Bid."
+      ],
+      "official_url": "https://www.dibbs.bsm.dla.mil/",
+      "source_checked_at": "2026-12-01 America/Chicago",
+      "source_status": "verified",
+      "status": "UNKNOWN",
+      "receipt": null,
+      "expires": null,
+      "notes": "Verified on dla.mil (Vendor Information Hub, 'DIBBS Vendor Registration', revised 2024-08-27): registration needs the company's five-character CAGE code (issued automatically at the end of SAM.gov registration, R18), then the vendor names a 'Super User' to control the account. DLA's own 'Getting Started' page lists SAM -> CAGE -> DIBBS as the three-step foundation for doing business with DLA. Most DoD procurements over $25,000 are also listed in SAM.gov, but the RFQ/quote mechanism itself is on DIBBS, not SAM.gov. CAUTION (verified on dla.mil 'What DLA Offers' and acquisition.gov FAR-supplement procurement notes): some DLA items, especially machined/critical parts, are 'qualified items' restricted to suppliers already on a Qualified Products List (QPL) or Qualified Suppliers List for Distributors/Manufacturers (QSLD/QSLM); a new vendor cannot just quote those on DIBBS. Before spending time on a DIBBS RFQ, seat 2 must check the solicitation's notes/clauses for a QPL/QSLD/'qualified item' restriction or an AMSC 'C' source-approval code. Plain commercial items such as bulk commodity stock are less likely to carry this restriction than machined or critical safety parts, but this must be confirmed per item, not assumed."
+    },
+    {
+      "id": "R24",
+      "order": 24,
+      "name": "SBA HUBZone eligibility check (free, based on address only)",
+      "jurisdiction": "federal",
+      "what_it_is": "A free SBA map check of whether the company's office address sits inside a federally-designated HUBZone. If yes, and 35% of employees live in a HUBZone too, the company can apply for HUBZone certification, a federal set-aside category.",
+      "why_needed": "The federal government sets a goal of 3% of all federal contract dollars for HUBZone-certified small businesses. Unlike Texas's HUB/VetHUB program (R17, now restricted to veterans) or Houston OBO's MBE/WBE (R16, race- or sex-based), HUBZone eligibility depends only on the business address and where employees live, not on the owner's background. Worth a two-minute check even if other certifications do not fit.",
+      "needed_for": [
+        "federal set-aside bids"
+      ],
+      "when": "anytime (just a lookup, no registration yet)",
+      "depends_on": [
+        "R00",
+        "R01"
+      ],
+      "cost": "$0",
+      "time_to_complete": "a few minutes to check; weeks if the owner later applies for certification",
+      "who": "team checks, reports back to owner",
+      "owner_needs_ready": [
+        "the company's exact office address (card R00)"
+      ],
+      "click_guide": [
+        "Team enters the company address at the SBA HUBZone map (no account needed to just check).",
+        "If the address is inside a HUBZone: tell the owner, and ask if the owner wants to apply for certification at MySBA Certifications (needs an active SAM.gov registration first, R18).",
+        "If the address is not inside a HUBZone: tell the owner this path is closed for now; no action needed."
+      ],
+      "official_url": "https://maps.certify.sba.gov/hubzone/map",
+      "source_checked_at": "2026-12-01 America/Chicago",
+      "source_status": "verified",
+      "status": "UNKNOWN",
+      "receipt": null,
+      "expires": null,
+      "notes": "Verified on sba.gov (HUBZone program page, last updated 2026-01-14): eligibility is checked on the official HUBZone map by address; certification itself is then applied for through MySBA Certifications (certifications.sba.gov), and needs an active SAM.gov registration. The map changed July 1, 2023, so an old favorable result cannot be assumed current. Run the company's exact office address against the current map before claiming anything."
+    },
+    {
+      "id": "R25",
+      "order": 25,
+      "name": "UH APEX Accelerator (free government-contracting counselor)",
+      "jurisdiction": "federal",
+      "what_it_is": "A free, federally-funded Procurement Technical Assistance Center (PTAC), run by the University of Houston, that gives one-on-one human counseling on bid/no-bid decisions, certifications and registrations, plus a daily 'bid-match' email of opportunities that fit the company.",
+      "why_needed": "A free second opinion from a human expert alongside the team's own research, and a free daily feed of matching bid notices across federal, state and local buyers - not just Beacon Bid and SAM.gov. Also the fastest route to find out which certifications (R16, R17, R24) actually apply.",
+      "needed_for": [
+        "all bids - a standing resource, not tied to one deal"
+      ],
+      "when": "anytime - free signup, no obligation",
+      "depends_on": [
+        "R00"
+      ],
+      "cost": "$0",
+      "time_to_complete": "UNKNOWN (signup plus a first counseling call)",
+      "who": "owner (signs up personally; a counselor calls or emails back)",
+      "owner_needs_ready": [
+        "company identity card (R00)",
+        "a short description of what the company sells"
+      ],
+      "click_guide": [
+        "Go to https://www.uhapex.uh.edu and request one-on-one consulting / register as a client.",
+        "Ask about: (1) the free daily bid-match notification service, (2) which of R16/R17/R24 certifications the company can actually use, (3) a review of the bid/no-bid decision on the open deal.",
+        "This is a human service, not a portal the team can fill in for the owner - the owner signs up personally."
+      ],
+      "official_url": "https://www.uhapex.uh.edu",
+      "source_checked_at": "2026-12-01 America/Chicago",
+      "source_status": "reported",
+      "source_status_note": "UH's own promotional pages (storystudio.chron.com, sbdc.uh.edu) describe the free one-on-one advising and bid-match service; the current intake/registration page on uhapex.uh.edu itself was not opened in this session to confirm the exact signup flow.",
+      "status": "UNKNOWN",
+      "receipt": null,
+      "expires": null,
+      "notes": "UH APEX Accelerator (formerly UH PTAC) serves the Houston area (28-32 counties depending on the source page). Past results cited by UH: $79M in 2017 and $128.6M combined 2017-2018 in contract awards traced to UH PTAC-assisted businesses (promotional figures, not independently verified). Texas has six PTAC/APEX centers total; UH is the one serving Houston."
+    },
+    {
+      "id": "R26",
+      "order": 26,
+      "name": "SBA Mentor-Protege Program (teaming for past performance)",
+      "jurisdiction": "federal",
+      "what_it_is": "A free SBA-approved pairing with an established company (the mentor) that gives the small business (the protege) technical and business help, and lets the two form a joint venture (JV) that bids as one company. The JV can use the mentor's past performance and size, while the protege keeps its own small business status.",
+      "why_needed": "Answers a common blocker: some notices require prior prime contracts of similar size (for example three), which a new company does not have, so the team has to pass. A mentor-protege joint venture is the standard, legitimate way a company with zero past performance can still compete on contracts that ask for a track record, by combining with an established mentor's history.",
+      "needed_for": [
+        "any federal bid that requires past performance the company does not have"
+      ],
+      "when": "worth starting once the company has SAM.gov Active (R18) and a one-page capability statement (R11); finding and agreeing with a mentor takes time, so earlier is better",
+      "depends_on": [
+        "R00",
+        "R18",
+        "R11"
+      ],
+      "cost": "$0 (SBA does not charge for the program; the mentor-protege agreement itself is between the two companies)",
+      "time_to_complete": "UNKNOWN (finding a willing mentor and agreeing terms is the slow part, not the SBA paperwork)",
+      "who": "owner decides whether to pursue this; team finds candidate mentors and drafts the plain-English explanation",
+      "owner_needs_ready": [
+        "capability statement (R11)",
+        "a clear idea of what the company brings to a mentor (price, service, local delivery) since the mentor must show a real developmental relationship, not just a name on paper"
+      ],
+      "click_guide": [
+        "No action required to understand this - it is optional and does not block any current bid.",
+        "When ready: the team can search SBA's Small Business Search (R19) and GovTribe-style directories for established companies in the same product lines (metal supply, general supply) that already hold government contracts, to propose as a mentor.",
+        "A written mentor-protege agreement must be submitted to and approved by SBA before any joint-venture bid; the team drafts the plain-English version, a lawyer or the mentor's own counsel should review the legal agreement.",
+        "The owner (as the protege's authorized person) and the mentor's authorized person both sign; SBA approves the agreement, not just the two companies."
+      ],
+      "official_url": "https://www.sba.gov/federal-contracting/contracting-assistance-programs/sba-mentor-protege-program",
+      "source_checked_at": "2026-12-01 America/Chicago",
+      "source_status": "verified",
+      "status": "UNKNOWN",
+      "receipt": null,
+      "expires": null,
+      "notes": "Verified on sba.gov and 13 CFR 125.9 / joint-ventures page: the 8(a) and All Small Mentor-Protege programs merged into one SBA Mentor-Protege Program on 2020-11-16. A mentor and protege can joint venture as a small business for any small business contract if the protege qualifies as small on its own; joint venture benefits include collective representation of past performance, shared costs and resources, and leveraging the mentor's experience and market share. The protege must perform at least 40% of the work the joint venture performs. SBA regulations prohibit a contracting agency from requiring the same past-performance record from both the mentor and the protege (reported, cited by industry legal sources, not re-read on the primary CFR text in this session). A joint venture under the program may be awarded up to three contracts within two years. This is a serious commitment, not a quick registration step - the owner should treat it as a business decision, not a form to fill in."
+    },
+    {
+      "id": "R27",
+      "order": 27,
+      "name": "SBA Surety Bond Guarantee Program (if a contract needs a bond)",
+      "jurisdiction": "federal",
+      "what_it_is": "A program where the SBA guarantees bid, performance and payment bonds issued by SBA-approved surety companies, so a small or new business that a regular surety would turn down can still get bonded for a contract that requires it.",
+      "why_needed": "Section 34 of the compliance role already asks whether a solicitation requires a bond; most small supply buys do not, but a larger contract or one with a performance bond clause could stop the company cold without this program, since a brand-new company has no bonding history.",
+      "needed_for": [
+        "a federal, state or local contract whose terms require a bid, performance or payment bond"
+      ],
+      "when": "only if and when a specific solicitation requires a bond (check section 34 of the compliance role first)",
+      "depends_on": [
+        "R00"
+      ],
+      "cost": "SBA charges no fee for a bid bond guarantee; for other bond types the contractor pays SBA a guarantee fee (reported as 0.6% of the contract amount) plus the surety company's own premium",
+      "time_to_complete": "UNKNOWN - apply through an SBA-authorized surety agent, not SBA directly",
+      "who": "owner decides; team finds an authorized agent once a bond is actually required",
+      "owner_needs_ready": [
+        "the specific solicitation's bond requirement (amount and type)",
+        "basic company financials the surety agent will ask for"
+      ],
+      "click_guide": [
+        "No action until a notice requires a bond.",
+        "If a future notice requires one: find an SBA-authorized surety agent at the official site below, not a random bonding company.",
+        "SBA can guarantee bonds up to 6.5 million dollars for an individual contract (up to 9 or 14 million in some cases); confirm the current limit on the official page before relying on it, since these numbers change."
+      ],
+      "official_url": "https://www.sba.gov/surety-bonds",
+      "source_checked_at": "2026-12-01 America/Chicago",
+      "source_status": "verified",
+      "status": "UNKNOWN",
+      "receipt": null,
+      "expires": null,
+      "notes": "Verified on sba.gov: the program guarantees bid, performance, payment and ancillary bonds; SBA covers as much as 90% of a surety's losses if the small business defaults, helping businesses that would not otherwise qualify for commercial bonding get access. Treat this as not needed until a notice's terms mention a bid, performance or payment bond; revisit the moment one does."
+    }
+  ],
+  "_template_note": "Generic starting copy. Every status starts at UNKNOWN. Fill card R00 with your own company values (never tax or bank numbers). Configured for Houston, Texas by default; city, county and state steps are configurable."
+}
